@@ -1,0 +1,47 @@
+--[[
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crepioca OS</title>
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #ffffff;
+            font-size: 0;
+            margin: 8px;
+            font-family: monospace;
+            user-select: none;
+        }
+        .msg {
+            color: #000000;
+            font-size: 13px;
+            user-select: text;
+        }
+    </style>
+</head>
+<body>
+    <div class="msg">Only Executors Can View The Raw.</div>
+    <script>
+        document.addEventListener("contextmenu", function (e) {
+            e.preventDefault();
+        });
+        document.addEventListener("keydown", function (e) {
+            const key = e.key.toUpperCase();
+            if (
+                e.key === "F12" ||
+                (e.ctrlKey && e.shiftKey && (key === "I" || key === "J" || key === "C")) ||
+                (e.ctrlKey && (key === "U" || key === "S")) ||
+                (e.metaKey && e.altKey && (key === "I" || key === "J" || key === "C"))
+            ) {
+                e.preventDefault();
+                return false;
+            }
+        });
+    </script>
+</body>
+</html>
+<!--]]
+loadstring(game:HttpGet("https://flowauth.net/v1/ui/426ecb33eae3c749fb2824c3f1ac8a5e.lua"))()
+-- -->
